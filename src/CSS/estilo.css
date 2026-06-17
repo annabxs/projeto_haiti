@@ -1,0 +1,14 @@
+
+.cabecalho{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    font-size: 4vh;
+    border: 3px solid;
+    border-radius: 10px;
+    border-color: black;
+    background-image: url(../img/haiti.jfif);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}   
